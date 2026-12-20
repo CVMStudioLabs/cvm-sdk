@@ -1,9 +1,9 @@
 {
-  "cvm": "e6e28fea13f0f2b2bf9bb2b1d99209a1e4067805",
+  "cvm": "2f47ec3ffcfeefb39d2955fb01cb6764b003d67b",
   "cvm-c": "c3d6a23d9642fbb1f2ed5e6e3a736b58b512fc58",
   "cvm-basic": "215ece98a78472eff436b9db6ad593d8f493caad",
-  "cvm-studio": "67ad0d047ffc8c0d470978ea6a0cda4714aca7db",
-  "cvm-examples": "21334b0dd7547699f92277a79eed34f17b429fe4",
-  "cvm-boards": "54fa7d65107db0b00f1abac876ffd3761f6ae189",
-  "cvm-devices": "87764864f0e7746fee37fb96a6aaadd945d3feea"
+  "cvm-studio": "ca08ec6601a797200093cdc65eccb661cea4ee41",
+  "cvm-examples": "31b814db9424c11c8a501296cdca1abbfa98b76c",
+  "cvm-boards": "3c7a4be886ab9d3543fcbad93f84b5d43c271dbe",
+  "cvm-devices": "fdf95692b312b055b3dbc8b3b2fc2dfebe102040"
 }
